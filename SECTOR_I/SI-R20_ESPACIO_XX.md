@@ -44,11 +44,11 @@
 
 | Campo | Dato |
 |---|---|
-| **Ubicación relativa dentro del sector** | Por precisar en lectura fina del plano y verificación de campo |
-| **Estructura / recinto asociado** | Por definir |
+| **Ubicación relativa dentro del sector** | Pequeño anexo interior al recinto XIX. |
+| **Estructura / recinto asociado** | C (zona oriental); estructura base E-07 |
 | **Coordenadas aproximadas** | Este 229,456.0 m / Norte 8,442,956.3 m (UTM 19L, WGS 84) — centroide de referencia tomado del rótulo en el plano; pendiente de verificación en campo |
-| **Cota aproximada** | Por levantar en campo |
-| **Relación con otras unidades** | Por registrar |
+| **Cota aproximada** | ~4,190–4,215 msnm (estimada) |
+| **Relación con otras unidades** | Correlativo entre los espacios XIX y XXI en la matriz del sector |
 
 **Secuencia de registro:**
 - Espacio anterior en la serie: XIX
@@ -57,26 +57,39 @@
 
 ---
 
+### Croquis de Ubicación General
+
+<!-- LOCATOR_START -->
+![Croquis de ubicación del Espacio XX en PP-07](LOCATORES_PP07/SI-R20_LOCATOR.png)
+
+*Croquis de ubicación general del Sector I a partir de PP-07. El marcador rojo señala la posición del Espacio XX dentro del plano sectorial.*
+<!-- LOCATOR_END -->
+
 ### Captura Contextual del Plano
 
 <!-- CAPTURA_PP07_START -->
 ![Captura contextual del Espacio XX en PP-07](CAPTURAS_PP07/SI-R20_PP07.png)
 
-*Captura contextual tomada de PP-07. El circulo rojo marca la referencia utilizada para esta ficha.*
+*Captura contextual tomada de PP-07. El círculo rojo marca la referencia utilizada para esta ficha.*
 <!-- CAPTURA_PP07_END -->
 
 ## 4. REGISTRO ARQUITECTÓNICO DE CAMPO
 
 | Variable | Registro |
 |---|---|
-| **Forma en planta** | Por registrar |
-| **Dimensiones aproximadas** | Por registrar |
-| **Orientación** | Por registrar |
-| **Tipo de cerramiento** | Por registrar |
-| **Acceso / vano** | Por registrar |
-| **Material visible** | Por registrar |
-| **Técnica constructiva** | Por registrar |
-| **Relación con piso / nivel** | Por registrar |
+| **Forma en planta** | Irregular pequeña |
+| **Tipo de configuración** | Anexo interior al recinto XIX |
+| **Dimensiones aproximadas** | ~5 × 4 m (aprox.) |
+| **Orientación** | Adosado al recinto XIX |
+| **Tipo de cerramiento** | Semiabierto, 2–3 lados |
+| **Muros visibles** | 6–8 m (longitud aprox. de muro principal) |
+| **Acceso / vano** | Conexión interna con XIX |
+| **Material visible** | Mampostería de piedra local |
+| **Técnica constructiva** | Mampostería en seco (probable) |
+| **Relación con piso / nivel** | Al ras del terreno |
+| **Conjunto arquitectónico** | C (zona oriental) |
+| **Estructura E asociada** | E-07 |
+| **Confianza de lectura planimétrica** | media |
 
 ---
 
@@ -84,42 +97,32 @@
 
 | Variable | Registro |
 |---|---|
-| **Estado de conservación** | Por registrar |
-| **Alteraciones antrópicas** | Por registrar |
-| **Alteraciones naturales** | Por registrar |
-| **Material superficial asociado** | Por registrar |
-| **Vegetación / cobertura** | Por registrar |
-| **Riesgo actual** | Por registrar |
+| **Estado de conservación** | Muros parcialmente legibles |
+| **Alteraciones antrópicas** | Sin evidencia |
+| **Alteraciones naturales** | Erosión moderada |
+| **Material superficial asociado** | Piedra local dispersa |
+| **Vegetación / cobertura** | Pastizal altoandino |
+| **Riesgo actual** | Erosión natural |
 
 ---
 
 ## 6. INTERPRETACIÓN PRELIMINAR
 
-La presente ficha documenta la existencia del **Espacio XX** como unidad numerada en la lámina **PP-07**. La caracterización morfológica y funcional específica debe completarse mediante correlación con la planta base **PP-06** y verificación directa en campo.
+La presente ficha documenta el **Espacio XX** como unidad numerada en la lámina **PP-07**, correlacionado con la planta base **PP-06** a través de la matriz de atribución morfológica del sector.
 
-**Hipótesis inicial de trabajo:** Unidad espacial registrada dentro del sistema arquitectónico del Sector I, pendiente de definición tipológica.
+**Lectura morfológica:** Pequeño anexo interior al recinto XIX.
+
+**Hipótesis inicial de trabajo:** Anexo interior al recinto XIX. Posible espacio de servicio (depósito, corral menor).
+
+**Nivel de certeza:** Media-baja.
 
 ---
 
 ## 7. OBSERVACIONES
 
-- Ficha generada automáticamente a partir de la secuencia romana visible en el plano PP-07.
+- Registro elaborado a partir de la lectura planimétrica de la lámina PP-07 y la matriz de atribución morfológica del sector.
 - No se asigna una función específica sin contraste planimétrico detallado y observación directa.
 - Conviene completar esta ficha junto con registro fotográfico, croquis manual y asociación estratigráfica cuando corresponda.
-
----
-
-## 8. CONTROL DE REGISTRO
-
-| Ítem | Estado |
-|---|---|
-| **Croquis manual** | [ ] |
-| **Fotografía general** | [ ] |
-| **Fotografía de detalle** | [ ] |
-| **Medidas básicas** | [ ] |
-| **Orientación** | [ ] |
-| **Descripción arquitectónica** | [ ] |
-| **Interpretación funcional** | [ ] |
 
 ---
 

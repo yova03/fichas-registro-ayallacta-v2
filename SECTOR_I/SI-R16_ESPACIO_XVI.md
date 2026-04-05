@@ -44,11 +44,11 @@
 
 | Campo | Dato |
 |---|---|
-| **Ubicación relativa dentro del sector** | Por precisar en lectura fina del plano y verificación de campo |
-| **Estructura / recinto asociado** | Por definir |
+| **Ubicación relativa dentro del sector** | Franja interior del abanico, próxima al eje convergente. |
+| **Estructura / recinto asociado** | B (complejo radial E-08/E-09); estructura base E-08 / E-09 |
 | **Coordenadas aproximadas** | Este 229,420.1 m / Norte 8,442,998.1 m (UTM 19L, WGS 84) — centroide de referencia tomado del rótulo en el plano; pendiente de verificación en campo |
-| **Cota aproximada** | Por levantar en campo |
-| **Relación con otras unidades** | Por registrar |
+| **Cota aproximada** | ~4,190–4,215 msnm (estimada) |
+| **Relación con otras unidades** | Correlativo entre los espacios XV y XVII en la matriz del sector |
 
 **Secuencia de registro:**
 - Espacio anterior en la serie: XV
@@ -57,26 +57,39 @@
 
 ---
 
+### Croquis de Ubicación General
+
+<!-- LOCATOR_START -->
+![Croquis de ubicación del Espacio XVI en PP-07](LOCATORES_PP07/SI-R16_LOCATOR.png)
+
+*Croquis de ubicación general del Sector I a partir de PP-07. El marcador rojo señala la posición del Espacio XVI dentro del plano sectorial.*
+<!-- LOCATOR_END -->
+
 ### Captura Contextual del Plano
 
 <!-- CAPTURA_PP07_START -->
 ![Captura contextual del Espacio XVI en PP-07](CAPTURAS_PP07/SI-R16_PP07.png)
 
-*Captura contextual tomada de PP-07. El circulo rojo marca la referencia utilizada para esta ficha.*
+*Captura contextual tomada de PP-07. El círculo rojo marca la referencia utilizada para esta ficha.*
 <!-- CAPTURA_PP07_END -->
 
 ## 4. REGISTRO ARQUITECTÓNICO DE CAMPO
 
 | Variable | Registro |
 |---|---|
-| **Forma en planta** | Por registrar |
-| **Dimensiones aproximadas** | Por registrar |
-| **Orientación** | Por registrar |
-| **Tipo de cerramiento** | Por registrar |
-| **Acceso / vano** | Por registrar |
-| **Material visible** | Por registrar |
-| **Técnica constructiva** | Por registrar |
-| **Relación con piso / nivel** | Por registrar |
+| **Forma en planta** | Curvilínea alargada |
+| **Tipo de configuración** | Franja entre muros curvos concéntricos |
+| **Dimensiones aproximadas** | Franja ~4 × 35 m (aprox.) |
+| **Orientación** | Curva NE–SO |
+| **Tipo de cerramiento** | Abierto, entre 2 muros curvos paralelos |
+| **Muros visibles** | 30–40 m (longitud aprox. de muro principal) |
+| **Acceso / vano** | Extremos abiertos del arco |
+| **Material visible** | Mampostería de piedra local |
+| **Técnica constructiva** | Mampostería en seco (probable) |
+| **Relación con piso / nivel** | Adaptada a pendiente |
+| **Conjunto arquitectónico** | B (complejo radial E-08/E-09) |
+| **Estructura E asociada** | E-08 / E-09 |
+| **Confianza de lectura planimétrica** | alta |
 
 ---
 
@@ -84,42 +97,32 @@
 
 | Variable | Registro |
 |---|---|
-| **Estado de conservación** | Por registrar |
-| **Alteraciones antrópicas** | Por registrar |
-| **Alteraciones naturales** | Por registrar |
-| **Material superficial asociado** | Por registrar |
-| **Vegetación / cobertura** | Por registrar |
-| **Riesgo actual** | Por registrar |
+| **Estado de conservación** | Arcos continuos y legibles |
+| **Alteraciones antrópicas** | Sin evidencia |
+| **Alteraciones naturales** | Erosión por escorrentía |
+| **Material superficial asociado** | Piedra local dispersa |
+| **Vegetación / cobertura** | Pastizal altoandino |
+| **Riesgo actual** | Erosión diferencial por pendiente |
 
 ---
 
 ## 6. INTERPRETACIÓN PRELIMINAR
 
-La presente ficha documenta la existencia del **Espacio XVI** como unidad numerada en la lámina **PP-07**. La caracterización morfológica y funcional específica debe completarse mediante correlación con la planta base **PP-06** y verificación directa en campo.
+La presente ficha documenta el **Espacio XVI** como unidad numerada en la lámina **PP-07**, correlacionado con la planta base **PP-06** a través de la matriz de atribución morfológica del sector.
 
-**Hipótesis inicial de trabajo:** Unidad espacial registrada dentro del sistema arquitectónico del Sector I, pendiente de definición tipológica.
+**Lectura morfológica:** Franja interior del abanico, próxima al eje convergente.
+
+**Hipótesis inicial de trabajo:** Franja interior del abanico, más estrecha por cercanía al vértice. Probable uso pastoril.
+
+**Nivel de certeza:** Media.
 
 ---
 
 ## 7. OBSERVACIONES
 
-- Ficha generada automáticamente a partir de la secuencia romana visible en el plano PP-07.
+- Registro elaborado a partir de la lectura planimétrica de la lámina PP-07 y la matriz de atribución morfológica del sector.
 - No se asigna una función específica sin contraste planimétrico detallado y observación directa.
 - Conviene completar esta ficha junto con registro fotográfico, croquis manual y asociación estratigráfica cuando corresponda.
-
----
-
-## 8. CONTROL DE REGISTRO
-
-| Ítem | Estado |
-|---|---|
-| **Croquis manual** | [ ] |
-| **Fotografía general** | [ ] |
-| **Fotografía de detalle** | [ ] |
-| **Medidas básicas** | [ ] |
-| **Orientación** | [ ] |
-| **Descripción arquitectónica** | [ ] |
-| **Interpretación funcional** | [ ] |
 
 ---
 

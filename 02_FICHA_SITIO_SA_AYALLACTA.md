@@ -187,7 +187,7 @@ CROQUIS DE EMPLAZAMIENTO (Esquemático — orientación N arriba)
 
 | Rol | Nombre |
 |---|---|
-| **Asesor** | Dr./Mgt. Wilber Bolívar Yapura |
+| **Asesor** | Mgt. Wilber Bolívar Yapura |
 | **Bachiller** | Darif Yovani Cabrera Huaycachea |
 | **Bachiller** | Eliana Sulca Villasante |
 | **Institución** | UNSAAC — Escuela Profesional de Arqueología |
@@ -195,4 +195,4 @@ CROQUIS DE EMPLAZAMIENTO (Esquemático — orientación N arriba)
 
 ---
 
-*Ficha elaborada: Abril 2026 | Basada en análisis de planos PP-01 al PP-09*
+*Ficha elaborada: Abril 2026 | Basada en análisis de planos PU-01 al PP-09*

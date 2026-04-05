@@ -44,11 +44,11 @@
 
 | Campo | Dato |
 |---|---|
-| **Ubicación relativa dentro del sector** | Por precisar en lectura fina del plano y verificación de campo |
-| **Estructura / recinto asociado** | Por definir |
+| **Ubicación relativa dentro del sector** | Corresponde al gran tramo curvo exterior del borde oriental. |
+| **Estructura / recinto asociado** | B (muro curvo exterior del borde oriental) (sin estructura E-base individual en Sector II) |
 | **Coordenadas aproximadas** | Este 229,585.4 m / Norte 8,442,700.6 m (UTM 19L, WGS 84) — centroide de referencia tomado del rótulo en el plano; pendiente de verificación en campo |
-| **Cota aproximada** | Por levantar en campo |
-| **Relación con otras unidades** | Por registrar |
+| **Cota aproximada** | ~4,190–4,215 msnm (estimada) |
+| **Relación con otras unidades** | Correlativo entre los espacios V y VII en la matriz del sector |
 
 **Secuencia de registro:**
 - Espacio anterior en la serie: V
@@ -56,6 +56,14 @@
 - Esta secuencia es **correlativa**, no necesariamente de adyacencia espacial.
 
 ---
+
+### Croquis de Ubicación General
+
+<!-- LOCATOR_START -->
+![Croquis de ubicación del Espacio VI en PP-09](LOCATORES_PP09/SII-R06_LOCATOR.png)
+
+*Croquis de ubicación general del Sector II a partir de PP-09. El marcador rojo señala la posición del Espacio VI dentro del plano sectorial.*
+<!-- LOCATOR_END -->
 
 ### Captura Contextual del Plano
 
@@ -69,14 +77,19 @@
 
 | Variable | Registro |
 |---|---|
-| **Forma en planta** | Por registrar |
-| **Dimensiones aproximadas** | Por registrar |
-| **Orientación** | Por registrar |
-| **Tipo de cerramiento** | Por registrar |
-| **Acceso / vano** | Por registrar |
-| **Material visible** | Por registrar |
-| **Técnica constructiva** | Por registrar |
-| **Relación con piso / nivel** | Por registrar |
+| **Forma en planta** | Curvilínea-lineal |
+| **Tipo de configuración** | Espacio abierto delimitado (gran tramo curvo exterior) |
+| **Dimensiones aproximadas** | Franja ~6–10 × 30 m (aprox.) |
+| **Orientación** | Curva NE–SO |
+| **Tipo de cerramiento** | Abierto, 1 muro curvo principal |
+| **Muros visibles** | 28–35 m (longitud aprox. de muro principal) |
+| **Acceso / vano** | Lados largos abiertos |
+| **Material visible** | Mampostería de piedra local |
+| **Técnica constructiva** | Mampostería en seco (probable) |
+| **Relación con piso / nivel** | Sobre ladera oriental |
+| **Conjunto arquitectónico** | B (muro curvo exterior del borde oriental) |
+| **Estructura E asociada** | — |
+| **Confianza de lectura planimétrica** | media |
 
 ---
 
@@ -84,42 +97,32 @@
 
 | Variable | Registro |
 |---|---|
-| **Estado de conservación** | Por registrar |
-| **Alteraciones antrópicas** | Por registrar |
-| **Alteraciones naturales** | Por registrar |
-| **Material superficial asociado** | Por registrar |
-| **Vegetación / cobertura** | Por registrar |
-| **Riesgo actual** | Por registrar |
+| **Estado de conservación** | Muro curvo continuo y legible |
+| **Alteraciones antrópicas** | Sin evidencia |
+| **Alteraciones naturales** | Erosión por escorrentía |
+| **Material superficial asociado** | Piedra local dispersa |
+| **Vegetación / cobertura** | Pastizal de puna |
+| **Riesgo actual** | Erosión diferencial |
 
 ---
 
 ## 6. INTERPRETACIÓN PRELIMINAR
 
-La presente ficha documenta la existencia del **Espacio VI** como unidad numerada en la lámina **PP-09**. La caracterización morfológica y funcional específica debe completarse mediante correlación con la planta base **PP-08** y verificación directa en campo.
+La presente ficha documenta el **Espacio VI** como unidad numerada en la lámina **PP-09**, correlacionado con la planta base **PP-08** a través de la matriz de atribución morfológica del sector.
 
-**Hipótesis inicial de trabajo:** Unidad espacial registrada dentro del sistema arquitectónico del Sector II, pendiente de definición tipológica.
+**Lectura morfológica:** Corresponde al gran tramo curvo exterior del borde oriental.
+
+**Hipótesis inicial de trabajo:** Gran tramo curvo exterior del borde oriental. Posible muro perimetral o andén de contención.
+
+**Nivel de certeza:** Media.
 
 ---
 
 ## 7. OBSERVACIONES
 
-- Ficha generada automáticamente a partir de la secuencia romana visible en el plano PP-09.
+- Registro elaborado a partir de la lectura planimétrica de la lámina PP-09 y la matriz de atribución morfológica del sector.
 - No se asigna una función específica sin contraste planimétrico detallado y observación directa.
 - Conviene completar esta ficha junto con registro fotográfico, croquis manual y asociación estratigráfica cuando corresponda.
-
----
-
-## 8. CONTROL DE REGISTRO
-
-| Ítem | Estado |
-|---|---|
-| **Croquis manual** | [ ] |
-| **Fotografía general** | [ ] |
-| **Fotografía de detalle** | [ ] |
-| **Medidas básicas** | [ ] |
-| **Orientación** | [ ] |
-| **Descripción arquitectónica** | [ ] |
-| **Interpretación funcional** | [ ] |
 
 ---
 

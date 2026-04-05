@@ -79,7 +79,7 @@ La Estructura 11 consiste en un **muro de traza curva o en arco** ubicado en la 
 **Características:**
 - Traza curva o en arco
 - Abertura aproximada: 30–50 m de extensión total
-- El plano muestra el muro con trama de hatching, confirmando construcción en piedra
+- El plano muestra el muro con trama de achurado, confirmando construcción en piedra
 - Puede ser el segmento visible de un recinto circular más amplio, parcialmente destruido
 
 ---

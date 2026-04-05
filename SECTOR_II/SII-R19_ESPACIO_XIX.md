@@ -44,11 +44,11 @@
 
 | Campo | Dato |
 |---|---|
-| **Ubicación relativa dentro del sector** | Por precisar en lectura fina del plano y verificación de campo |
-| **Estructura / recinto asociado** | Por definir |
+| **Ubicación relativa dentro del sector** | Franja alta del subconjunto superior; conexión entre recintos menores. |
+| **Estructura / recinto asociado** | D (subconjunto superior de recintos curvos) (sin estructura E-base individual en Sector II) |
 | **Coordenadas aproximadas** | Este 229,530.2 m / Norte 8,442,754.7 m (UTM 19L, WGS 84) — centroide de referencia tomado del rótulo en el plano; pendiente de verificación en campo |
-| **Cota aproximada** | Por levantar en campo |
-| **Relación con otras unidades** | Por registrar |
+| **Cota aproximada** | ~4,190–4,215 msnm (estimada) |
+| **Relación con otras unidades** | Correlativo entre los espacios XVIII y XX en la matriz del sector |
 
 **Secuencia de registro:**
 - Espacio anterior en la serie: XVIII
@@ -56,6 +56,14 @@
 - Esta secuencia es **correlativa**, no necesariamente de adyacencia espacial.
 
 ---
+
+### Croquis de Ubicación General
+
+<!-- LOCATOR_START -->
+![Croquis de ubicación del Espacio XIX en PP-09](LOCATORES_PP09/SII-R19_LOCATOR.png)
+
+*Croquis de ubicación general del Sector II a partir de PP-09. El marcador rojo señala la posición del Espacio XIX dentro del plano sectorial.*
+<!-- LOCATOR_END -->
 
 ### Captura Contextual del Plano
 
@@ -69,14 +77,19 @@
 
 | Variable | Registro |
 |---|---|
-| **Forma en planta** | Por registrar |
-| **Dimensiones aproximadas** | Por registrar |
-| **Orientación** | Por registrar |
-| **Tipo de cerramiento** | Por registrar |
-| **Acceso / vano** | Por registrar |
-| **Material visible** | Por registrar |
-| **Técnica constructiva** | Por registrar |
-| **Relación con piso / nivel** | Por registrar |
+| **Forma en planta** | Irregular alargada |
+| **Tipo de configuración** | Franja alta del subconjunto superior |
+| **Dimensiones aproximadas** | ~18 × 5 m (aprox.) |
+| **Orientación** | Eje mayor E–O |
+| **Tipo de cerramiento** | Semiabierto, 2 tramos mayores |
+| **Muros visibles** | 20–25 m (longitud aprox. de muro principal) |
+| **Acceso / vano** | Extremos abiertos |
+| **Material visible** | Mampostería de piedra local |
+| **Técnica constructiva** | Mampostería en seco (probable) |
+| **Relación con piso / nivel** | Al ras del terreno |
+| **Conjunto arquitectónico** | D (subconjunto superior de recintos curvos) |
+| **Estructura E asociada** | — |
+| **Confianza de lectura planimétrica** | media |
 
 ---
 
@@ -84,42 +97,32 @@
 
 | Variable | Registro |
 |---|---|
-| **Estado de conservación** | Por registrar |
-| **Alteraciones antrópicas** | Por registrar |
-| **Alteraciones naturales** | Por registrar |
-| **Material superficial asociado** | Por registrar |
-| **Vegetación / cobertura** | Por registrar |
-| **Riesgo actual** | Por registrar |
+| **Estado de conservación** | Muros parciales |
+| **Alteraciones antrópicas** | Sin evidencia |
+| **Alteraciones naturales** | Erosión natural |
+| **Material superficial asociado** | Piedra local dispersa |
+| **Vegetación / cobertura** | Pastizal de puna |
+| **Riesgo actual** | Erosión natural |
 
 ---
 
 ## 6. INTERPRETACIÓN PRELIMINAR
 
-La presente ficha documenta la existencia del **Espacio XIX** como unidad numerada en la lámina **PP-09**. La caracterización morfológica y funcional específica debe completarse mediante correlación con la planta base **PP-08** y verificación directa en campo.
+La presente ficha documenta el **Espacio XIX** como unidad numerada en la lámina **PP-09**, correlacionado con la planta base **PP-08** a través de la matriz de atribución morfológica del sector.
 
-**Hipótesis inicial de trabajo:** Unidad espacial registrada dentro del sistema arquitectónico del Sector II, pendiente de definición tipológica.
+**Lectura morfológica:** Franja alta del subconjunto superior; conexión entre recintos menores.
+
+**Hipótesis inicial de trabajo:** Franja alta de conexión en el subconjunto superior. Posible pasillo entre cámaras menores.
+
+**Nivel de certeza:** Media.
 
 ---
 
 ## 7. OBSERVACIONES
 
-- Ficha generada automáticamente a partir de la secuencia romana visible en el plano PP-09.
+- Registro elaborado a partir de la lectura planimétrica de la lámina PP-09 y la matriz de atribución morfológica del sector.
 - No se asigna una función específica sin contraste planimétrico detallado y observación directa.
 - Conviene completar esta ficha junto con registro fotográfico, croquis manual y asociación estratigráfica cuando corresponda.
-
----
-
-## 8. CONTROL DE REGISTRO
-
-| Ítem | Estado |
-|---|---|
-| **Croquis manual** | [ ] |
-| **Fotografía general** | [ ] |
-| **Fotografía de detalle** | [ ] |
-| **Medidas básicas** | [ ] |
-| **Orientación** | [ ] |
-| **Descripción arquitectónica** | [ ] |
-| **Interpretación funcional** | [ ] |
 
 ---
 

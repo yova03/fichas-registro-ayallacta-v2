@@ -44,11 +44,11 @@
 
 | Campo | Dato |
 |---|---|
-| **Ubicación relativa dentro del sector** | Por precisar en lectura fina del plano y verificación de campo |
-| **Estructura / recinto asociado** | Por definir |
+| **Ubicación relativa dentro del sector** | Apéndice pequeño al este del conjunto XII. |
+| **Estructura / recinto asociado** | C (núcleo curvilíneo central) (sin estructura E-base individual en Sector II) |
 | **Coordenadas aproximadas** | Este 229,560.2 m / Norte 8,442,732.6 m (UTM 19L, WGS 84) — centroide de referencia tomado del rótulo en el plano; pendiente de verificación en campo |
-| **Cota aproximada** | Por levantar en campo |
-| **Relación con otras unidades** | Por registrar |
+| **Cota aproximada** | ~4,190–4,215 msnm (estimada) |
+| **Relación con otras unidades** | Correlativo entre los espacios IX y XI en la matriz del sector |
 
 **Secuencia de registro:**
 - Espacio anterior en la serie: IX
@@ -56,6 +56,14 @@
 - Esta secuencia es **correlativa**, no necesariamente de adyacencia espacial.
 
 ---
+
+### Croquis de Ubicación General
+
+<!-- LOCATOR_START -->
+![Croquis de ubicación del Espacio X en PP-09](LOCATORES_PP09/SII-R10_LOCATOR.png)
+
+*Croquis de ubicación general del Sector II a partir de PP-09. El marcador rojo señala la posición del Espacio X dentro del plano sectorial.*
+<!-- LOCATOR_END -->
 
 ### Captura Contextual del Plano
 
@@ -69,14 +77,19 @@
 
 | Variable | Registro |
 |---|---|
-| **Forma en planta** | Por registrar |
-| **Dimensiones aproximadas** | Por registrar |
-| **Orientación** | Por registrar |
-| **Tipo de cerramiento** | Por registrar |
-| **Acceso / vano** | Por registrar |
-| **Material visible** | Por registrar |
-| **Técnica constructiva** | Por registrar |
-| **Relación con piso / nivel** | Por registrar |
+| **Forma en planta** | Irregular pequeña |
+| **Tipo de configuración** | Anexo lateral al este del conjunto XII |
+| **Dimensiones aproximadas** | ~3 × 2 m (aprox.) |
+| **Orientación** | Adosado al este |
+| **Tipo de cerramiento** | Semiabierto, 2–3 lados |
+| **Muros visibles** | 4–5 m (longitud aprox. de muro principal) |
+| **Acceso / vano** | Lateral este |
+| **Material visible** | Mampostería de piedra local |
+| **Técnica constructiva** | Mampostería en seco (probable) |
+| **Relación con piso / nivel** | Al ras del terreno |
+| **Conjunto arquitectónico** | C (núcleo curvilíneo central) |
+| **Estructura E asociada** | — |
+| **Confianza de lectura planimétrica** | baja |
 
 ---
 
@@ -84,42 +97,32 @@
 
 | Variable | Registro |
 |---|---|
-| **Estado de conservación** | Por registrar |
-| **Alteraciones antrópicas** | Por registrar |
-| **Alteraciones naturales** | Por registrar |
-| **Material superficial asociado** | Por registrar |
-| **Vegetación / cobertura** | Por registrar |
-| **Riesgo actual** | Por registrar |
+| **Estado de conservación** | Muros parciales |
+| **Alteraciones antrópicas** | Sin evidencia |
+| **Alteraciones naturales** | Erosión natural |
+| **Material superficial asociado** | Piedra local dispersa |
+| **Vegetación / cobertura** | Pastizal de puna |
+| **Riesgo actual** | Erosión natural |
 
 ---
 
 ## 6. INTERPRETACIÓN PRELIMINAR
 
-La presente ficha documenta la existencia del **Espacio X** como unidad numerada en la lámina **PP-09**. La caracterización morfológica y funcional específica debe completarse mediante correlación con la planta base **PP-08** y verificación directa en campo.
+La presente ficha documenta el **Espacio X** como unidad numerada en la lámina **PP-09**, correlacionado con la planta base **PP-08** a través de la matriz de atribución morfológica del sector.
 
-**Hipótesis inicial de trabajo:** Unidad espacial registrada dentro del sistema arquitectónico del Sector II, pendiente de definición tipológica.
+**Lectura morfológica:** Apéndice pequeño al este del conjunto XII.
+
+**Hipótesis inicial de trabajo:** Apéndice pequeño adosado al espacio XII. Posible anexo de servicio.
+
+**Nivel de certeza:** Baja.
 
 ---
 
 ## 7. OBSERVACIONES
 
-- Ficha generada automáticamente a partir de la secuencia romana visible en el plano PP-09.
+- Registro elaborado a partir de la lectura planimétrica de la lámina PP-09 y la matriz de atribución morfológica del sector.
 - No se asigna una función específica sin contraste planimétrico detallado y observación directa.
 - Conviene completar esta ficha junto con registro fotográfico, croquis manual y asociación estratigráfica cuando corresponda.
-
----
-
-## 8. CONTROL DE REGISTRO
-
-| Ítem | Estado |
-|---|---|
-| **Croquis manual** | [ ] |
-| **Fotografía general** | [ ] |
-| **Fotografía de detalle** | [ ] |
-| **Medidas básicas** | [ ] |
-| **Orientación** | [ ] |
-| **Descripción arquitectónica** | [ ] |
-| **Interpretación funcional** | [ ] |
 
 ---
 

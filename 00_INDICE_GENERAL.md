@@ -5,7 +5,7 @@
 
 **Tesis:** Estudio de la Distribución de las Estructuras Arquitectónicas del Sitio Arqueológico Ayallacta Cerro Collquemarca correspondiente al Periodo Intermedio Tardío  
 **Institución:** Universidad Nacional de San Antonio Abad del Cusco — Escuela Profesional de Arqueología  
-**Asesor:** Dr. Wilber Bolívar Yapura  
+**Asesor:** Mgt. Wilber Bolívar Yapura  
 **Investigadores:** Bach. Darif Yovani Cabrera Huaycachea | Bach. Eliana Sulca Villasante  
 **Fecha:** Noviembre 2025  
 **Sistema de Coordenadas:** WGS 84 UTM 19L  
@@ -19,22 +19,32 @@ FICHAS_REGISTRO/
 ├── 00_INDICE_GENERAL.md
 ├── 01_INVENTARIO_PLANOS.md
 ├── 02_FICHA_SITIO_SA_AYALLACTA.md
+├── 03_GLOSARIO_TIPOLOGICO.md
+├── 04_MATRIZ_CORRELACION_ESTRUCTURAS_ESPACIOS.md
+├── 05_ANALISIS_COMPARATIVO_SECTORES.md
 ├── _tools/
+│   ├── fill_fichas_morfologia.py
+│   ├── generate_locator_maps.py
 │   └── generate_space_fichas.py
 ├── SECTOR_I/
 │   ├── SI-00_SECTOR_I_GENERAL.md
+│   ├── SI-M01_MATRIZ_ATRIBUCION_ESPACIOS_PP07.md
 │   ├── SI-E01_ESTRUCTURA_06.md
 │   ├── ...
 │   ├── SI-E09_ESTRUCTURA_16.md
 │   ├── SI-R01_ESPACIO_I.md
 │   ├── ...
-│   └── SI-R29_ESPACIO_XXIX.md
+│   ├── SI-R29_ESPACIO_XXIX.md
+│   ├── CAPTURAS_PP07/  (29 PNG — detalle)
+│   └── LOCATORES_PP07/ (29 PNG — ubicación general)
 └── SECTOR_II/
     ├── SII-00_SECTOR_II_GENERAL.md
     ├── SII-M01_MATRIZ_ATRIBUCION_ESPACIOS_PP09.md
     ├── SII-R01_ESPACIO_I.md
     ├── ...
-    └── SII-R35_ESPACIO_XXXV.md
+    ├── SII-R35_ESPACIO_XXXV.md
+    ├── CAPTURAS_PP09/  (35 PNG — detalle)
+    └── LOCATORES_PP09/ (35 PNG — ubicación general)
 ```
 
 **Criterio vigente de organización:**
@@ -54,8 +64,11 @@ FICHAS_REGISTRO/
 | Fichas de espacios Sector I (PP-07) | 29 |
 | Fichas de espacios Sector II (PP-09) | 35 |
 | Fichas sectoriales (SI-00, SII-00) | 2 |
+| Matrices de atribución (SI-M01, SII-M01) | 2 |
+| Documentos analíticos (glosario, correlación, comparativo) | 3 |
 | Ficha general del sitio | 1 |
-| **Total fichas de registro** | **76** |
+| **Total documentos de registro** | **81** |
+| Imágenes de apoyo (capturas de detalle + locator maps) | 128 |
 
 ---
 
@@ -66,6 +79,16 @@ FICHAS_REGISTRO/
 | Estructuras Sector I | SI-E01 a SI-E09 | PP-06 / PP-07 |
 | Espacios Sector I | SI-R01 a SI-R29 | PP-07 |
 | Espacios Sector II | SII-R01 a SII-R35 | PP-09 |
+
+---
+
+## DOCUMENTOS ANALÍTICOS COMPLEMENTARIOS
+
+| Documento | Contenido | Uso en la tesis |
+|---|---|---|
+| `03_GLOSARIO_TIPOLOGICO.md` | Definiciones formales de categorías morfológicas usadas en las fichas | Marco terminológico del capítulo de resultados |
+| `04_MATRIZ_CORRELACION_ESTRUCTURAS_ESPACIOS.md` | Mapeo directo e inverso entre estructuras E-XX / conjuntos A–J y los 64 espacios romanos | Base para vincular las dos series de numeración |
+| `05_ANALISIS_COMPARATIVO_SECTORES.md` | Conteo cuantitativo por categoría morfológica y contraste intersectorial | Evidencia empírica para el capítulo de resultados |
 
 ---
 

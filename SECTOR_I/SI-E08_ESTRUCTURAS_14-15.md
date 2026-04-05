@@ -82,7 +82,7 @@ Las Estructuras 14 y 15 conforman un **par de muros lineales paralelos** orienta
 - Orientación: E–O (perpendicular al eje N–S del sitio)
 - Longitud estimada de cada muro: 80–110 m
 - Separación entre muros: ~5–15 m
-- Trama de hatching en ambos, confirmando construcción en piedra
+- Trama de achurado en ambos, confirmando construcción en piedra
 - Posiblemente el extremo de un sistema de andenes o corrales escalonados
 
 ---

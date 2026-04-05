@@ -68,7 +68,7 @@ LEYENDA:
 
 ## 4. DESCRIPCIÓN MORFOLÓGICA
 
-La Estructura 10 consiste en un **muro lineal** de orientación aproximadamente este-oeste ubicado en la parte más septentrional del Sector I, funcionando como un elemento límite en la cima del cerro. En el plano PP-06, aparece representado con la trama de hatching característica de los muros de piedra, con una extensión considerable aunque menor que los muros del flanco sur del sector.
+La Estructura 10 consiste en un **muro lineal** de orientación aproximadamente este-oeste ubicado en la parte más septentrional del Sector I, funcionando como un elemento límite en la cima del cerro. En el plano PP-06, aparece representado con la trama de achurado característica de los muros de piedra, con una extensión considerable aunque menor que los muros del flanco sur del sector.
 
 **Características:**
 - Segmento de muro recto o ligeramente curvo

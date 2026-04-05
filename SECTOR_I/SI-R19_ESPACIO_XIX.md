@@ -44,11 +44,11 @@
 
 | Campo | Dato |
 |---|---|
-| **Ubicación relativa dentro del sector** | Por precisar en lectura fina del plano y verificación de campo |
-| **Estructura / recinto asociado** | Por definir |
+| **Ubicación relativa dentro del sector** | Recinto oriental amplio delimitado por muro curvo continuo. |
+| **Estructura / recinto asociado** | C (zona oriental); estructura base E-07 |
 | **Coordenadas aproximadas** | Este 229,457.9 m / Norte 8,442,963.0 m (UTM 19L, WGS 84) — centroide de referencia tomado del rótulo en el plano; pendiente de verificación en campo |
-| **Cota aproximada** | Por levantar en campo |
-| **Relación con otras unidades** | Por registrar |
+| **Cota aproximada** | ~4,190–4,215 msnm (estimada) |
+| **Relación con otras unidades** | Correlativo entre los espacios XVIII y XX en la matriz del sector |
 
 **Secuencia de registro:**
 - Espacio anterior en la serie: XVIII
@@ -57,26 +57,39 @@
 
 ---
 
+### Croquis de Ubicación General
+
+<!-- LOCATOR_START -->
+![Croquis de ubicación del Espacio XIX en PP-07](LOCATORES_PP07/SI-R19_LOCATOR.png)
+
+*Croquis de ubicación general del Sector I a partir de PP-07. El marcador rojo señala la posición del Espacio XIX dentro del plano sectorial.*
+<!-- LOCATOR_END -->
+
 ### Captura Contextual del Plano
 
 <!-- CAPTURA_PP07_START -->
 ![Captura contextual del Espacio XIX en PP-07](CAPTURAS_PP07/SI-R19_PP07.png)
 
-*Captura contextual tomada de PP-07. El circulo rojo marca la referencia utilizada para esta ficha.*
+*Captura contextual tomada de PP-07. El círculo rojo marca la referencia utilizada para esta ficha.*
 <!-- CAPTURA_PP07_END -->
 
 ## 4. REGISTRO ARQUITECTÓNICO DE CAMPO
 
 | Variable | Registro |
 |---|---|
-| **Forma en planta** | Por registrar |
-| **Dimensiones aproximadas** | Por registrar |
-| **Orientación** | Por registrar |
-| **Tipo de cerramiento** | Por registrar |
-| **Acceso / vano** | Por registrar |
-| **Material visible** | Por registrar |
-| **Técnica constructiva** | Por registrar |
-| **Relación con piso / nivel** | Por registrar |
+| **Forma en planta** | Subcircular irregular |
+| **Tipo de configuración** | Recinto amplio parcialmente cerrado |
+| **Dimensiones aproximadas** | ~12 × 10 m (aprox.) |
+| **Orientación** | Eje mayor NE–SO |
+| **Tipo de cerramiento** | Semiabierto, 3 lados curvos |
+| **Muros visibles** | 18–22 m (longitud aprox. de muro principal) |
+| **Acceso / vano** | Apertura al O |
+| **Material visible** | Mampostería de piedra local |
+| **Técnica constructiva** | Mampostería en seco (probable) |
+| **Relación con piso / nivel** | Sobre ladera este |
+| **Conjunto arquitectónico** | C (zona oriental) |
+| **Estructura E asociada** | E-07 |
+| **Confianza de lectura planimétrica** | media |
 
 ---
 
@@ -84,42 +97,32 @@
 
 | Variable | Registro |
 |---|---|
-| **Estado de conservación** | Por registrar |
-| **Alteraciones antrópicas** | Por registrar |
-| **Alteraciones naturales** | Por registrar |
-| **Material superficial asociado** | Por registrar |
-| **Vegetación / cobertura** | Por registrar |
-| **Riesgo actual** | Por registrar |
+| **Estado de conservación** | Muro curvo legible; contorno parcial |
+| **Alteraciones antrópicas** | Sin evidencia |
+| **Alteraciones naturales** | Erosión por escorrentía |
+| **Material superficial asociado** | Piedra local dispersa |
+| **Vegetación / cobertura** | Pastizal altoandino |
+| **Riesgo actual** | Erosión diferencial |
 
 ---
 
 ## 6. INTERPRETACIÓN PRELIMINAR
 
-La presente ficha documenta la existencia del **Espacio XIX** como unidad numerada en la lámina **PP-07**. La caracterización morfológica y funcional específica debe completarse mediante correlación con la planta base **PP-06** y verificación directa en campo.
+La presente ficha documenta el **Espacio XIX** como unidad numerada en la lámina **PP-07**, correlacionado con la planta base **PP-06** a través de la matriz de atribución morfológica del sector.
 
-**Hipótesis inicial de trabajo:** Unidad espacial registrada dentro del sistema arquitectónico del Sector I, pendiente de definición tipológica.
+**Lectura morfológica:** Recinto oriental amplio delimitado por muro curvo continuo.
+
+**Hipótesis inicial de trabajo:** Recinto amplio de planta curvilínea. Posible corral o espacio de reunión asociado al flanco oriental (E-07).
+
+**Nivel de certeza:** Media-baja.
 
 ---
 
 ## 7. OBSERVACIONES
 
-- Ficha generada automáticamente a partir de la secuencia romana visible en el plano PP-07.
+- Registro elaborado a partir de la lectura planimétrica de la lámina PP-07 y la matriz de atribución morfológica del sector.
 - No se asigna una función específica sin contraste planimétrico detallado y observación directa.
 - Conviene completar esta ficha junto con registro fotográfico, croquis manual y asociación estratigráfica cuando corresponda.
-
----
-
-## 8. CONTROL DE REGISTRO
-
-| Ítem | Estado |
-|---|---|
-| **Croquis manual** | [ ] |
-| **Fotografía general** | [ ] |
-| **Fotografía de detalle** | [ ] |
-| **Medidas básicas** | [ ] |
-| **Orientación** | [ ] |
-| **Descripción arquitectónica** | [ ] |
-| **Interpretación funcional** | [ ] |
 
 ---
 

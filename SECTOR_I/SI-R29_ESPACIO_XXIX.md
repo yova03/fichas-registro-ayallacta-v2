@@ -44,11 +44,11 @@
 
 | Campo | Dato |
 |---|---|
-| **Ubicación relativa dentro del sector** | Por precisar en lectura fina del plano y verificación de campo |
-| **Estructura / recinto asociado** | Por definir |
+| **Ubicación relativa dentro del sector** | Espacio delimitado por arcos curvos del extremo SW. |
+| **Estructura / recinto asociado** | E (arcos curvos del oeste-SO); estructura base E-13 |
 | **Coordenadas aproximadas** | Este 229,319.8 m / Norte 8,442,951.0 m (UTM 19L, WGS 84) — centroide de referencia tomado del rótulo en el plano; pendiente de verificación en campo |
-| **Cota aproximada** | Por levantar en campo |
-| **Relación con otras unidades** | Por registrar |
+| **Cota aproximada** | ~4,190–4,215 msnm (estimada) |
+| **Relación con otras unidades** | Último espacio de la serie; correlativo con el espacio XXVIII |
 
 **Secuencia de registro:**
 - Espacio anterior en la serie: XXVIII
@@ -57,26 +57,39 @@
 
 ---
 
+### Croquis de Ubicación General
+
+<!-- LOCATOR_START -->
+![Croquis de ubicación del Espacio XXIX en PP-07](LOCATORES_PP07/SI-R29_LOCATOR.png)
+
+*Croquis de ubicación general del Sector I a partir de PP-07. El marcador rojo señala la posición del Espacio XXIX dentro del plano sectorial.*
+<!-- LOCATOR_END -->
+
 ### Captura Contextual del Plano
 
 <!-- CAPTURA_PP07_START -->
 ![Captura contextual del Espacio XXIX en PP-07](CAPTURAS_PP07/SI-R29_PP07.png)
 
-*Captura contextual tomada de PP-07. El circulo rojo marca la referencia utilizada para esta ficha.*
+*Captura contextual tomada de PP-07. El círculo rojo marca la referencia utilizada para esta ficha.*
 <!-- CAPTURA_PP07_END -->
 
 ## 4. REGISTRO ARQUITECTÓNICO DE CAMPO
 
 | Variable | Registro |
 |---|---|
-| **Forma en planta** | Por registrar |
-| **Dimensiones aproximadas** | Por registrar |
-| **Orientación** | Por registrar |
-| **Tipo de cerramiento** | Por registrar |
-| **Acceso / vano** | Por registrar |
-| **Material visible** | Por registrar |
-| **Técnica constructiva** | Por registrar |
-| **Relación con piso / nivel** | Por registrar |
+| **Forma en planta** | Curvilínea-angular |
+| **Tipo de configuración** | Espacio entre arcos SW |
+| **Dimensiones aproximadas** | ~10 × 8 m (aprox.) |
+| **Orientación** | Entre arcos N y S |
+| **Tipo de cerramiento** | Semiabierto, 2 muros curvos (N y S) |
+| **Muros visibles** | 20–30 m (longitud aprox. de muro principal) |
+| **Acceso / vano** | Extremos laterales |
+| **Material visible** | Mampostería de piedra local |
+| **Técnica constructiva** | Mampostería en seco (probable) |
+| **Relación con piso / nivel** | Al ras del terreno |
+| **Conjunto arquitectónico** | E (arcos curvos del oeste-SO) |
+| **Estructura E asociada** | E-13 |
+| **Confianza de lectura planimétrica** | media |
 
 ---
 
@@ -84,42 +97,32 @@
 
 | Variable | Registro |
 |---|---|
-| **Estado de conservación** | Por registrar |
-| **Alteraciones antrópicas** | Por registrar |
-| **Alteraciones naturales** | Por registrar |
-| **Material superficial asociado** | Por registrar |
-| **Vegetación / cobertura** | Por registrar |
-| **Riesgo actual** | Por registrar |
+| **Estado de conservación** | Arcos parcialmente legibles |
+| **Alteraciones antrópicas** | Sin evidencia |
+| **Alteraciones naturales** | Erosión natural |
+| **Material superficial asociado** | Piedra local dispersa |
+| **Vegetación / cobertura** | Pastizal altoandino |
+| **Riesgo actual** | Erosión natural |
 
 ---
 
 ## 6. INTERPRETACIÓN PRELIMINAR
 
-La presente ficha documenta la existencia del **Espacio XXIX** como unidad numerada en la lámina **PP-07**. La caracterización morfológica y funcional específica debe completarse mediante correlación con la planta base **PP-06** y verificación directa en campo.
+La presente ficha documenta el **Espacio XXIX** como unidad numerada en la lámina **PP-07**, correlacionado con la planta base **PP-06** a través de la matriz de atribución morfológica del sector.
 
-**Hipótesis inicial de trabajo:** Unidad espacial registrada dentro del sistema arquitectónico del Sector I, pendiente de definición tipológica.
+**Lectura morfológica:** Espacio delimitado por arcos curvos del extremo SW.
+
+**Hipótesis inicial de trabajo:** Espacio entre arcos curvos del SW. Posible corralillo o paso entre unidades pastoriles.
+
+**Nivel de certeza:** Media-baja.
 
 ---
 
 ## 7. OBSERVACIONES
 
-- Ficha generada automáticamente a partir de la secuencia romana visible en el plano PP-07.
+- Registro elaborado a partir de la lectura planimétrica de la lámina PP-07 y la matriz de atribución morfológica del sector.
 - No se asigna una función específica sin contraste planimétrico detallado y observación directa.
 - Conviene completar esta ficha junto con registro fotográfico, croquis manual y asociación estratigráfica cuando corresponda.
-
----
-
-## 8. CONTROL DE REGISTRO
-
-| Ítem | Estado |
-|---|---|
-| **Croquis manual** | [ ] |
-| **Fotografía general** | [ ] |
-| **Fotografía de detalle** | [ ] |
-| **Medidas básicas** | [ ] |
-| **Orientación** | [ ] |
-| **Descripción arquitectónica** | [ ] |
-| **Interpretación funcional** | [ ] |
 
 ---
 

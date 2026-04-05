@@ -79,7 +79,7 @@ La Estructura 16 es el **elemento más meridional del Sector I**, ubicado en la 
 - Orientación: aproximadamente E–O
 - Longitud estimada: 60–90 m
 - Posición de cierre o remate sur del conjunto de estructuras lineales (14–15–16 como sistema escalonado)
-- Trama de hatching confirma construcción en piedra
+- Trama de achurado confirma construcción en piedra
 
 ---
 

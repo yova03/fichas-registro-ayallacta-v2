@@ -76,7 +76,7 @@ La Estructura 12 es el **muro lineal más occidental** del Sector I. En el plano
 - Orientación: N–S con posible desviación
 - Longitud estimada: 80–130 m
 - Aislado del resto de las estructuras del sector (separación notable)
-- Trama de hatching confirma construcción en piedra
+- Trama de achurado confirma construcción en piedra
 
 ---
 

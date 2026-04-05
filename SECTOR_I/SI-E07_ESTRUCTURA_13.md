@@ -73,7 +73,7 @@ LEYENDA:
 
 ## 4. DESCRIPCIÓN MORFOLÓGICA
 
-La Estructura 13 es un **muro de traza curva o en arco** ubicado en el extremo suroeste del Sector I. Comparte tipología con la Estructura 11 (zona noroeste), configurando un posible patrón de recintos semicirculares en el flanco occidental del sector. En el plano PP-06 aparece como una curva de arco con trama de hatching, lo que confirma construcción en piedra.
+La Estructura 13 es un **muro de traza curva o en arco** ubicado en el extremo suroeste del Sector I. Comparte tipología con la Estructura 11 (zona noroeste), configurando un posible patrón de recintos semicirculares en el flanco occidental del sector. En el plano PP-06 aparece como una curva de arco con trama de achurado, lo que confirma construcción en piedra.
 
 **Características:**
 - Forma semicircular o en arco
